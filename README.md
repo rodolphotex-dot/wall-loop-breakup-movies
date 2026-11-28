@@ -9,6 +9,14 @@ y. The elastic constants are those of 5CB, K1 : K2 : K3 = 1.59 : 1 : 2.10. Each 
 polarizers along x and y (wavelength 545 nm), averaged over 100 Monte Carlo cycles (MCC), and one frame is written
 every 100 MCC. The easy axis of the uniform substrate is along the horizontal axis.
 
+**Watch the movies in the browser:** https://rodolphotex-dot.github.io/wall-loop-breakup-movies/
+
+| ρ = 4 (healing) | ρ = 8 (breakup) | heating to 0.6 T_NI |
+|---|---|---|
+| ![](previews/healing_perturbation_rho4_5CB.gif) | ![](previews/breakup_perturbation_rho8_5CB.gif) | ![](previews/breakup_thermal_5CB_T060.gif) |
+
+The previews above are reduced GIFs; the full-resolution files are in `movies/` (download with "View raw").
+
 | movie | protocol |
 |---|---|
 | [`healing_perturbation_rho4_5CB.mp4`](movies/healing_perturbation_rho4_5CB.mp4) | director randomized in a vertical cylinder of radius ρ = 4 on the wall, at 0.2 T_NI: the wall is restored |
